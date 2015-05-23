@@ -23,6 +23,7 @@
 - have funnnnn
 
 ### CoC
+- [here's a link](https://github.com/nodeschool/sanfrancisco/blob/gh-pages/code-of-conduct.md)
 - what the rules are
 - where people can learn more
 - how to report something and to whom
