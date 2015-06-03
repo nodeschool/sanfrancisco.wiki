@@ -1,5 +1,3 @@
-# Mentorship Guidelines and Advice
-
 So you want to be a Mentor at a NodeSchool Event?  **HOORAY !!!**
 
 Here's some general advice &amp; guidelines, and links to useful resources.
@@ -12,12 +10,10 @@ Here's some general advice &amp; guidelines, and links to useful resources.
 
 > This document is currently very Mac-focused.
 > Much of the advice will also line up with with *nix-based systems.
-> Contributions from [Windows](#experience-with-windows)-savvy developers is appreciated.
+> Contributions from [Windows](#experience-with-windows)-savvy developers are appreciated.
 
 
 ## On Being a Mentor
-
-> Just by showing up, you're helping!
 
 Every NodeSchool Event requires a different level of effort.
 It largely depends upon the Student-to-Mentor ratio, and the Students' collective level of knowledge.
@@ -35,7 +31,7 @@ In general, it's usually good practice to keep a light touch in your Mentoring.
 This helps the Student feel at ease and gain confidence in their own accomplishments.
 Even better, it encourages them to feel free to *ask for help*.
 
-- Encourage Students to pair up as they work
+- **Encourage Students to pair up as they work**
 
   There's a lot to be said for having people learn from each other.
   This even goes for two (or more) Students who have little-to-no Node.js experience.
@@ -44,7 +40,7 @@ Even better, it encourages them to feel free to *ask for help*.
 
   The Event staff may even suggest a bit of re-seating before the Event starts to balance the Students per level of knowledge.
 
-- Observe the Students, and offer help where needed
+- **Observe the Students, and offer help where needed**
 
   Sure, there will be moments when you'll be helping one or more Students for a good chunk of time,
   especially early on during [Setup](#setup).
@@ -60,7 +56,7 @@ Even better, it encourages them to feel free to *ask for help*.
 
   You might even suggest that they pair up with a more experienced Student sitting next to them, if all parties are willing.
 
-- Teach to the Student's level of understanding
+- **Teach to the Student's level of understanding**
 
   It's a delicate balance to provide *just the right amount* of help.
   Some Students will want to soak up everything they can,
@@ -79,7 +75,7 @@ Even better, it encourages them to feel free to *ask for help*.
   All that WAT?-ness you've become accustomed to is certainly too much to convey in one NodeSchool.
   Check in with the Student, and advise them accordingly.
 
-- Socialize!
+- **Socialize!**
 
   The Student will gain a lot of satisfaction from the technical goals that they achieve.
   They'll *also* gain a lot from the relationships that they build at the Event.
@@ -88,10 +84,12 @@ Even better, it encourages them to feel free to *ask for help*.
 ### Preparation
 
 There isn't that much preparation required for being a Mentor.
-Volunteering and showing up is often the most important part.
+Your willingness to volunteer and show up is the most important part.
 
 - Bring your laptop, your wisdom, and a smile
+
 - Have a good handle on setting up Node in a new environment
+
 - Make sure you've tried out one or two of the [Workshoppers](#choosing-a-workshopper) on your own
 
   The easy ones are sufficient, and you don't even need to complete them.
@@ -99,7 +97,7 @@ Volunteering and showing up is often the most important part.
 
 ### Experience with Windows
 
-Every Event is sure to have Students who will bring their Windows-based laptops.
+Every NodeSchool Event is sure to have Students who will bring their Windows-based laptops.
 
 Mentors who are experienced with Node development under Windows are highly valued, because Windows is ... well, *special*.
 It's good for an Event to have one or two Mentors on staff with this amazing niche knowledge,
@@ -112,7 +110,7 @@ The Student should choose a [Workshopper](http://nodeschool.io/#workshoppers) th
 They can pick a real challenge for themselves,
 or just spend the day re-hashing techniques they already know while chatting with folks and learning the Node.js environment.
 
-| If the Student ...                           | Suggestion                                                        |
+| If the Student ...                           | We recommend ...                                                  |
 | :---                                         | :---                                                              |
 | is completely new to JavaScript              | [javascripting](https://www.github.com/sethvincent/javascripting) |
 | is familiar with JavaScript from the browser | [learnyounode](https://www.github.com/workshopper/learnyounode)   |
@@ -133,7 +131,7 @@ If they want to dive into the Node framework itself, there's
 
 ## Setup
 
-The Student will need to have Node installed, and one of the Workshoppers.
+The Student will need to have Node installed, and one of the [Workshoppers](#choosing-a-workshopper).
 
 This period of time -- right at the start of the Event -- tends to have the highest demand on Mentors.
 You get extra gold stars here if you are familiar with [Windows](#experience-with-windows).
