@@ -23,6 +23,12 @@ Your expertise will be in greatest demand at the start of the Event
 when everyone is going through the [Setup](#setup) process.
 
 
+### Required Experience
+Mentors should be familiar with Node and Javascript. It's very helpful to have completed at least the `javascripting` and `learnyounode` [workshoppers](#choosing-a-workshopper) so you understand how the software works and what the attendees are dealing with.
+
+**Do you need be an expert Node ninja guru double-rainbow?** No! If you are stumped on an attendee's question, it's more than okay to call on another mentor for backup, or sit and work through the problem with the attendee. Teaching truly is the best way to learn; you don't need to have landed a patch in Node core to be a great mentor!
+
+
 ### How to Help
 
 Your role as a Mentor is to facilitate the learning experience of the Students.
