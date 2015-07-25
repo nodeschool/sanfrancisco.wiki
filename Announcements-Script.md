@@ -28,6 +28,11 @@
 - where people can learn more
 - how to report something and to whom
 
+### Pictures
+- we like to take pictures and tweet them and stuff
+- we also like to take a group picture at the end
+- if you are uncomfortable with pictures or don't want them taken, please talk to a mentor
+
 ## End
 
 ### Housekeeping
