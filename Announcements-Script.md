@@ -20,6 +20,7 @@
 - what people can expect from the next four hours
 - divide people up according to the workshopper they plan to work on
 - how to summon a mentor
+- working as groups
 - have funnnnn
 
 ### CoC
