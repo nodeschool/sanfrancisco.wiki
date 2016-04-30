@@ -10,6 +10,12 @@ remember to try to keep it brief!
   - "NodeSchool is an open source project run by volunteers with two goals: to create high quality programming curriculum and to host community learning events."
 - who our hosts are (yay Moz!)
 
+### Mentors
+- introduce mentors and how they'll be involved
+  - identify the mentors, ask them to introduce themselves briefly
+- how to summon a mentor
+- ask if any attendees have questions to start, and let everyone loose to begin!
+
 ### Format
 - what attendees can expect from the next four hours
   - free-form, self-driven hacking
@@ -33,11 +39,6 @@ remember to try to keep it brief!
 - where the beverages/food are
 - which areas should people stay in so we aren't wandering around sensitive areas
 
-### Mentors
-- introduce mentors and how they'll be involved
-  - identify the mentors, ask them to introduce themselves briefly
-- how to summon a mentor
-- ask if any attendees have questions to start, and let everyone loose to begin!
 
 ## End
 
