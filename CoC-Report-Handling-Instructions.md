@@ -40,7 +40,7 @@ These are steps that you, as an organizer, should take when you receive a report
 
 ## Less than 1 hour after
 
-1. If there is any general threat to attendees or the safety of anyone including conference staff is in doubt, summon security or police. If there is no imminent danger to anyone, and everyone is presently physically safe, involve law enforcement or security only at a victim's request.
+1. If there is any general threat to attendees or the safety of anyone including conference staff is in doubt, summon security or police. If there is no imminent danger to anyone, and everyone is presently physically safe, involve law enforcement or security only at a reporter's request.
 2. Inform other organizers that there has been a CoC breach. If the reporter said it was ok, provide basic details (what happened, approximate time). Example: Participant reported inappropriate comments from another participant around 8pm. If the reporter did not want details shared, at least let other organizers know there was a breach.
 3. If the reporter was ok with sharing details, schedule a meeting as soon as possible (that day) to discuss what happened, and our response.
 4. Document the report. 
@@ -59,5 +59,5 @@ These are steps that you, as an organizer, should take when you receive a report
 
 ## At the next event
 
-1. Communicate with the community about the incident. Something like "{THING} happened. This was a violation of our policy. We apologize for this. We have taken {ACTION}. This is a good time for all attendees to review our policy at {URL}. If anyone would like to discuss this further they can contact us using the information on the Code of Conduct." 
+1. Communicate with the community about the incident. Something like "{THING} happened. This was a violation of our policy. We have taken {ACTION}. This is a good time for all attendees to review our policy at {URL}. If anyone would like to discuss this further they can contact us using the information on the Code of Conduct." 
 2. DO NOT share details with uninvolved parties.
