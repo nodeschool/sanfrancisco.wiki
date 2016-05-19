@@ -6,7 +6,7 @@ This is meant to guide how we, as a group, handle reports.
 
 As volunteer mentors, NodeSchool SF does not require conflict or mediation training. If you receive a report, we ask you to take some initial action, but you are not required to confront anyone. That responsibilities lies with the event organizers. Mentors should feel comfortable and confident in their responsibilities at NodeSchool.
 
-Organizers of NodeSchool SF, as of May 2016, are [@jedireza](https://github.com/jedireza) and [@llkats](https://github.com/llkats). Additional organizers from other chapters may join organizationally (like NodeSchool Oakland), and have the same reporting responsibilities. All organizers will be introduced by name at the beginning of the event.
+Organizers of NodeSchool SF, as of May 2016, are [@jedireza](https://github.com/jedireza) and [@llkats](https://github.com/llkats). During joint events with other chapters (like NodeSchool Oakland), organizers present from the other chapters have the same reporting roles as NodeSchool SF organizers. All organizers will be introduced by name at the beginning of the event.
 
 Mentors of Nodeschool SF are anyone who volunteers in the monthly signup issue in GitHub.
 
