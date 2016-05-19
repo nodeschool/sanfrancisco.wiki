@@ -6,6 +6,10 @@ This is meant to guide how we, as a group, handle reports.
 
 As volunteer mentors, NodeSchool SF does not require conflict or mediation training. If you receive a report, we ask you to take some initial action, but you are not required to confront anyone. That responsibilities lies with the event organizers. Mentors should feel comfortable and confident in their responsibilities at NodeSchool.
 
+Organizers of NodeSchool SF, as of May 2016, are [@jedireza](https://github.com/jedireza) and [@llkats](https://github.com/llkats). Additional organizers from other chapters may join organizationally (like NodeSchool Oakland), and have the same reporting responsibilities. All organizers will be introduced by name at the beginning of the event.
+
+Mentors of Nodeschool SF are anyone who volunteers in the monthly signup issue in GitHub.
+
 ## Mentor Instructions: Immediately After A Report
 
 These are the steps you, as a mentor, should take when you receive a report of a Code of Conduct Abuse.
@@ -16,7 +20,7 @@ These are the steps you, as a mentor, should take when you receive a report of a
 4. Once an organizer joins you, the organizer will ask the reporter if they want you to stay.
 5. If you feel comfortable staying and the reporter wants you to stay, you may stay. If not (and that is perfectly okay), you may excuse yourself and go back to mentoring.
 
-## Mentor Instructions: Immediately After A Report
+## Organizer Instructions: Immediately After A Report
 
 These are steps that you, as an organizer, should take when you receive a report of a Code of Conduct Abuse.
 
