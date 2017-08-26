@@ -6,6 +6,7 @@
 - [ ] Create ti.to signup page
 - [ ] Update website with event time and venue address
   - note: explore NodeSchool Oakland's automation tooling
+- [ ] Update announcements slides
 
 # Outreach
 - [ ] Do some tweets
