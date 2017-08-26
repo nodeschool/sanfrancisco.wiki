@@ -8,3 +8,4 @@
 * [Announcements Script for Starting/Ending Events](https://github.com/nodeschool/sanfrancisco/wiki/Announcements-Script) 
 * [Event Organization Thoughts](https://github.com/nodeschool/sanfrancisco/wiki/Event-Organization-Thoughts)
 * [🍕 pizza🍕](https://github.com/nodeschool/sanfrancisco/wiki/Pizza)
+* [Pre Event Checklist](https://github.com/nodeschool/sanfrancisco/wiki/Pre-Event-Checklist)
