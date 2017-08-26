@@ -1,5 +1,6 @@
 # Logistics
 - [ ] Find a venue
+- [ ] Order stickers, nametags, and/or any other swag
 
 # Technical Setup
 - [ ] Create mentor signup issue on GitHub
