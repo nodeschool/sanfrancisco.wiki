@@ -1,0 +1,14 @@
+# Logistics
+- [ ] Find a venue
+
+# Technical Setup
+- [ ] Create mentor signup issue on GitHub
+- [ ] Create ti.to signup page
+- [ ] Update website with event time and venue address
+  - note: explore NodeSchool Oakland's automation tooling
+
+# Outreach
+- [ ] Do some tweets
+  - maybe tweet at some organizations to get some retweets?
+  - tweet to get mentors sometimes too, if mentor registration is low
+- [ ] Day or two before event: send a reminder email to registered attendees through ti.to
