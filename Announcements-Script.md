@@ -8,7 +8,7 @@ remember to try to keep it brief!
 - who we are
 - what nodeschool is
   - "NodeSchool is an open source project run by volunteers with two goals: to create high quality programming curriculum and to host community learning events."
-- who our hosts are (yay Moz!)
+- who our hosts are
 
 ### Mentors
 - introduce mentors and how they'll be involved
@@ -28,6 +28,10 @@ remember to try to keep it brief!
 - what the rules are
 - where people can learn more
 - how to report something and to whom
+
+### Contact us
+- email, twitter DMs are open
+- twitter hashtags
 
 ### Pictures
 - we like to take pictures and tweet them and stuff
