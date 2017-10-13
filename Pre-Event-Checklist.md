@@ -4,8 +4,8 @@
 
 # Technical Setup
 - [ ] Create mentor signup issue on GitHub
-- [ ] Create ti.to signup page
-- [ ] Update website with event time and venue address
+- [ ] Create ti.to signup page or the Meetup event
+- [ ] Update Website with event time and venue address
   - note: explore NodeSchool Oakland's automation tooling
 - [ ] Update announcements slides
 
