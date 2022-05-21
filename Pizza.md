@@ -5,3 +5,5 @@ Note: Whenever ordering pizza ahead of time, order at least one vegan pizza, and
 **Ordering Gluten Free**: To order a gluten free pizza you need to first select a SMALL pizza, then on the screen there is a collapsed menu at the bottom called CRUST OPTIONS. Expand that to select gluten free.
 
 On 4/30/22 for 21? people we bought from Papa John's 6 XL Pizzas, 2 L Pizzas, two cookie things, a chicken nugget thing, and a jalapeno popper thing. We had 2.5 pizzas left over.
+
+On 4/30/22 for 20 people we bought from Papa John's 7 XL Pizzas. TBD what's leftover.
